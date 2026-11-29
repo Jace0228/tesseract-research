@@ -1,6 +1,6 @@
 {
  "schema": "moon-watch/1",
- "generated_utc": "2026-11-28T14:16:50Z",
+ "generated_utc": "2026-11-29T14:16:51Z",
  "gate": {
   "A": "PASS",
   "B": "INCOMPLETE",
@@ -23045,38 +23045,26 @@
    "prime": false,
    "shower_enhanced": false,
    "start_utc": "2027-12-20T10:00:00Z",
-   "end_utc": "2027-12-20T16:00:00Z",
-   "peak_utc": "2027-12-20T15:00:00Z",
+   "end_utc": "2027-12-21T16:00:00Z",
+   "peak_utc": "2027-12-21T15:00:00Z",
    "illum_range": [
-    0.474,
+    0.365,
     0.497
    ],
-   "illum_at_peak": 0.474,
+   "illum_at_peak": 0.365,
    "phase": "waning",
    "dark_limb": "east (trailing)",
-   "solar_lon_at_peak": 268.09,
-   "g_dark_at_peak": 0.258,
+   "solar_lon_at_peak": 269.11,
+   "g_dark_at_peak": 0.293,
    "showers": [
-    {
-     "code": "GEM",
-     "name": "Geminids",
-     "profile_at_peak": 0.0,
-     "f_obs": 0.354,
-     "sub_radiant_lat_lon": [
-      11.6,
-      113.1
-     ],
-     "k": 4.153,
-     "calibration": "calibrated"
-    },
     {
      "code": "URS",
      "name": "Ursids",
-     "profile_at_peak": 0.026,
-     "f_obs": 0.279,
+     "profile_at_peak": 0.107,
+     "f_obs": 0.335,
      "sub_radiant_lat_lon": [
-      72.5,
-      139.6
+      72.8,
+      125.3
      ],
      "k": 0.243,
      "calibration": "provisional (no lunar calibration), x3 band"
@@ -23085,51 +23073,48 @@
    "rates_at_peak": {
     "30-40cm": {
      "eff": 0.9673,
-     "sigma_ln": 1.07,
-     "rate_per_h": 0.104,
+     "sigma_ln": 1.016,
+     "rate_per_h": 0.125,
      "band90": [
-      0.018,
-      0.606
+      0.023,
+      0.664
      ],
-     "sporadic_per_h": 0.102,
+     "sporadic_per_h": 0.116,
      "by_shower_per_h": {
-      "GEM": 0.0,
-      "URS": 0.002
+      "URS": 0.008
      },
      "extrapolated": false
     },
     "20cm": {
      "eff": 0.4179,
-     "sigma_ln": 1.261,
-     "rate_per_h": 0.045,
+     "sigma_ln": 1.216,
+     "rate_per_h": 0.054,
      "band90": [
-      0.006,
-      0.358
+      0.007,
+      0.398
      ],
-     "sporadic_per_h": 0.044,
+     "sporadic_per_h": 0.05,
      "by_shower_per_h": {
-      "GEM": 0.0,
-      "URS": 0.001
+      "URS": 0.004
      },
      "extrapolated": false
     },
     "10cm": {
      "eff": 0.1477,
-     "sigma_ln": 1.261,
-     "rate_per_h": 0.016,
+     "sigma_ln": 1.216,
+     "rate_per_h": 0.019,
      "band90": [
-      0.002,
-      0.127
+      0.003,
+      0.141
      ],
-     "sporadic_per_h": 0.016,
+     "sporadic_per_h": 0.018,
      "by_shower_per_h": {
-      "GEM": 0.0,
-      "URS": 0.0
+      "URS": 0.001
      },
      "extrapolated": true
     }
    },
-   "sigma_ln": 1.069,
+   "sigma_ln": 1.015,
    "hourly_ref": [
     [
      "2027-12-20T10:00:00Z",
@@ -23160,6 +23145,126 @@
      "2027-12-20T15:00:00Z",
      0.1078,
      1.0691
+    ],
+    [
+     "2027-12-20T16:00:00Z",
+     0.1085,
+     1.068
+    ],
+    [
+     "2027-12-20T17:00:00Z",
+     0.1093,
+     1.0669
+    ],
+    [
+     "2027-12-20T18:00:00Z",
+     0.1101,
+     1.0657
+    ],
+    [
+     "2027-12-20T19:00:00Z",
+     0.1108,
+     1.0644
+    ],
+    [
+     "2027-12-20T20:00:00Z",
+     0.1116,
+     1.0631
+    ],
+    [
+     "2027-12-20T21:00:00Z",
+     0.1123,
+     1.0617
+    ],
+    [
+     "2027-12-20T22:00:00Z",
+     0.113,
+     1.0602
+    ],
+    [
+     "2027-12-20T23:00:00Z",
+     0.1139,
+     1.0585
+    ],
+    [
+     "2027-12-21T00:00:00Z",
+     0.1146,
+     1.0572
+    ],
+    [
+     "2027-12-21T01:00:00Z",
+     0.1156,
+     1.0554
+    ],
+    [
+     "2027-12-21T02:00:00Z",
+     0.1165,
+     1.0534
+    ],
+    [
+     "2027-12-21T03:00:00Z",
+     0.1174,
+     1.0513
+    ],
+    [
+     "2027-12-21T04:00:00Z",
+     0.1181,
+     1.0491
+    ],
+    [
+     "2027-12-21T05:00:00Z",
+     0.119,
+     1.0468
+    ],
+    [
+     "2027-12-21T06:00:00Z",
+     0.1198,
+     1.0443
+    ],
+    [
+     "2027-12-21T07:00:00Z",
+     0.1208,
+     1.0417
+    ],
+    [
+     "2027-12-21T08:00:00Z",
+     0.1218,
+     1.039
+    ],
+    [
+     "2027-12-21T09:00:00Z",
+     0.1228,
+     1.036
+    ],
+    [
+     "2027-12-21T10:00:00Z",
+     0.1239,
+     1.033
+    ],
+    [
+     "2027-12-21T11:00:00Z",
+     0.1248,
+     1.0298
+    ],
+    [
+     "2027-12-21T12:00:00Z",
+     0.1258,
+     1.0264
+    ],
+    [
+     "2027-12-21T13:00:00Z",
+     0.1267,
+     1.0229
+    ],
+    [
+     "2027-12-21T14:00:00Z",
+     0.1279,
+     1.0191
+    ],
+    [
+     "2027-12-21T15:00:00Z",
+     0.1291,
+     1.0151
     ]
    ],
    "sites": [
@@ -23168,14 +23273,20 @@
      "lat": 40.71,
      "lon": -74.01,
      "tz": "America/New_York",
-     "hours": 1.25,
-     "expected_flashes_30_40cm": 0.13,
+     "hours": 4.25,
+     "expected_flashes_30_40cm": 0.48,
      "nights": [
       {
        "start_utc": "2027-12-20T10:00:00Z",
        "end_utc": "2027-12-20T11:15:00Z",
        "local": "Mon 12/20 05:00-06:15 EST",
        "hours": 1.25
+      },
+      {
+       "start_utc": "2027-12-21T08:15:00Z",
+       "end_utc": "2027-12-21T11:15:00Z",
+       "local": "Tue 12/21 03:15-06:15 EST",
+       "hours": 3.0
       }
      ]
     },
@@ -23184,14 +23295,20 @@
      "lat": 41.88,
      "lon": -87.63,
      "tz": "America/Chicago",
-     "hours": 2.25,
-     "expected_flashes_30_40cm": 0.23,
+     "hours": 5.25,
+     "expected_flashes_30_40cm": 0.59,
      "nights": [
       {
        "start_utc": "2027-12-20T10:00:00Z",
        "end_utc": "2027-12-20T12:15:00Z",
        "local": "Mon 12/20 04:00-06:15 CST",
        "hours": 2.25
+      },
+      {
+       "start_utc": "2027-12-21T09:15:00Z",
+       "end_utc": "2027-12-21T12:15:00Z",
+       "local": "Tue 12/21 03:15-06:15 CST",
+       "hours": 3.0
       }
      ]
     },
@@ -23200,14 +23317,20 @@
      "lat": 34.05,
      "lon": -118.24,
      "tz": "America/Los_Angeles",
-     "hours": 4.0,
-     "expected_flashes_30_40cm": 0.41,
+     "hours": 7.0,
+     "expected_flashes_30_40cm": 0.77,
      "nights": [
       {
        "start_utc": "2027-12-20T10:00:00Z",
        "end_utc": "2027-12-20T14:00:00Z",
        "local": "Mon 12/20 02:00-06:00 PST",
        "hours": 4.0
+      },
+      {
+       "start_utc": "2027-12-21T11:00:00Z",
+       "end_utc": "2027-12-21T14:00:00Z",
+       "local": "Tue 12/21 03:00-06:00 PST",
+       "hours": 3.0
       }
      ]
     },
@@ -23216,50 +23339,78 @@
      "lat": 51.51,
      "lon": -0.13,
      "tz": "Europe/London",
-     "hours": 0.0,
-     "expected_flashes_30_40cm": 0.0,
-     "nights": []
+     "hours": 3.0,
+     "expected_flashes_30_40cm": 0.35,
+     "nights": [
+      {
+       "start_utc": "2027-12-21T03:45:00Z",
+       "end_utc": "2027-12-21T06:45:00Z",
+       "local": "Tue 12/21 03:45-06:45 GMT",
+       "hours": 3.0
+      }
+     ]
     },
     {
      "site": "Madrid",
      "lat": 40.42,
      "lon": -3.7,
      "tz": "Europe/Madrid",
-     "hours": 0.0,
-     "expected_flashes_30_40cm": 0.0,
-     "nights": []
+     "hours": 3.25,
+     "expected_flashes_30_40cm": 0.37,
+     "nights": [
+      {
+       "start_utc": "2027-12-21T03:15:00Z",
+       "end_utc": "2027-12-21T06:30:00Z",
+       "local": "Tue 12/21 04:15-07:30 CET",
+       "hours": 3.25
+      }
+     ]
     },
     {
      "site": "Athens",
      "lat": 37.98,
      "lon": 23.73,
      "tz": "Europe/Athens",
-     "hours": 0.0,
-     "expected_flashes_30_40cm": 0.0,
-     "nights": []
+     "hours": 3.5,
+     "expected_flashes_30_40cm": 0.4,
+     "nights": [
+      {
+       "start_utc": "2027-12-21T01:15:00Z",
+       "end_utc": "2027-12-21T04:45:00Z",
+       "local": "Tue 12/21 03:15-06:45 EET",
+       "hours": 3.5
+      }
+     ]
     },
     {
      "site": "Tokyo",
      "lat": 35.68,
      "lon": 139.69,
      "tz": "Asia/Tokyo",
-     "hours": 0.0,
-     "expected_flashes_30_40cm": 0.0,
-     "nights": []
+     "hours": 4.0,
+     "expected_flashes_30_40cm": 0.43,
+     "nights": [
+      {
+       "start_utc": "2027-12-20T17:00:00Z",
+       "end_utc": "2027-12-20T21:00:00Z",
+       "local": "Tue 12/21 02:00-06:00 JST",
+       "hours": 4.0
+      }
+     ]
     },
     {
      "site": "Sydney",
      "lat": -33.87,
      "lon": 151.21,
      "tz": "Australia/Sydney",
-     "hours": 0.5,
-     "expected_flashes_30_40cm": 0.05,
+     "hours": 2.25,
+     "expected_flashes_30_40cm": 0.24,
      "nights": [
       {
        "start_utc": "2027-12-20T15:30:00Z",
-       "end_utc": "2027-12-20T16:00:00Z",
-       "local": "Tue 12/21 02:30-03:00 AEDT",
-       "hours": 0.5
+       "end_utc": "2027-12-20T17:45:00Z",
+       "local": "Tue 12/21 02:30-04:45 AEDT",
+       "hours": 2.25
       }
      ]
     },
@@ -23268,18 +23419,32 @@
      "lat": -23.55,
      "lon": -46.63,
      "tz": "America/Sao_Paulo",
-     "hours": 0.0,
-     "expected_flashes_30_40cm": 0.0,
-     "nights": []
+     "hours": 2.5,
+     "expected_flashes_30_40cm": 0.29,
+     "nights": [
+      {
+       "start_utc": "2027-12-21T05:00:00Z",
+       "end_utc": "2027-12-21T07:30:00Z",
+       "local": "Tue 12/21 02:00-04:30 -03",
+       "hours": 2.5
+      }
+     ]
     },
     {
      "site": "Cape Town",
      "lat": -33.92,
      "lon": 18.42,
      "tz": "Africa/Johannesburg",
-     "hours": 0.0,
-     "expected_flashes_30_40cm": 0.0,
-     "nights": []
+     "hours": 2.0,
+     "expected_flashes_30_40cm": 0.22,
+     "nights": [
+      {
+       "start_utc": "2027-12-21T00:30:00Z",
+       "end_utc": "2027-12-21T02:30:00Z",
+       "local": "Tue 12/21 02:30-04:30 SAST",
+       "hours": 2.0
+      }
+     ]
     }
    ]
   }

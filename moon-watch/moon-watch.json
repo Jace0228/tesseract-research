@@ -1,6 +1,6 @@
 {
  "schema": "moon-watch/1",
- "generated_utc": "2026-12-22T14:17:31Z",
+ "generated_utc": "2026-12-23T14:17:34Z",
  "gate": {
   "A": "PASS",
   "B": "INCOMPLETE",
@@ -47,31 +47,31 @@
  },
  "windows": [
   {
-   "id": "GEM-20261214",
+   "id": "GEM-20261215",
    "title": "Geminids window",
    "prime": true,
    "shower_enhanced": true,
-   "start_utc": "2026-12-14T00:00:00Z",
+   "start_utc": "2026-12-15T00:00:00Z",
    "end_utc": "2026-12-17T06:00:00Z",
-   "peak_utc": "2026-12-14T14:00:00Z",
+   "peak_utc": "2026-12-15T00:00:00Z",
    "illum_range": [
-    0.205,
+    0.287,
     0.498
    ],
-   "illum_at_peak": 0.252,
+   "illum_at_peak": 0.287,
    "phase": "waxing",
    "dark_limb": "west (leading)",
-   "solar_lon_at_peak": 262.21,
-   "g_dark_at_peak": 0.333,
+   "solar_lon_at_peak": 262.63,
+   "g_dark_at_peak": 0.32,
    "showers": [
     {
      "code": "GEM",
      "name": "Geminids",
-     "profile_at_peak": 0.988,
-     "f_obs": 0.847,
+     "profile_at_peak": 0.489,
+     "f_obs": 0.823,
      "sub_radiant_lat_lon": [
-      11.9,
-      -39.9
+      11.8,
+      -45.3
      ],
      "k": 4.153,
      "calibration": "calibrated"
@@ -80,169 +80,49 @@
    "rates_at_peak": {
     "30-40cm": {
      "eff": 0.9673,
-     "sigma_ln": 1.048,
-     "rate_per_h": 3.494,
+     "sigma_ln": 1.012,
+     "rate_per_h": 1.743,
      "band90": [
-      0.624,
-      19.578
+      0.33,
+      9.21
      ],
-     "sporadic_per_h": 0.132,
+     "sporadic_per_h": 0.127,
      "by_shower_per_h": {
-      "GEM": 3.362
+      "GEM": 1.616
      },
      "extrapolated": false
     },
     "20cm": {
      "eff": 0.4179,
-     "sigma_ln": 1.242,
-     "rate_per_h": 1.509,
+     "sigma_ln": 1.212,
+     "rate_per_h": 0.753,
      "band90": [
-      0.196,
-      11.651
+      0.103,
+      5.533
      ],
-     "sporadic_per_h": 0.057,
+     "sporadic_per_h": 0.055,
      "by_shower_per_h": {
-      "GEM": 1.452
+      "GEM": 0.698
      },
      "extrapolated": false
     },
     "10cm": {
      "eff": 0.1477,
-     "sigma_ln": 1.242,
-     "rate_per_h": 0.534,
+     "sigma_ln": 1.212,
+     "rate_per_h": 0.266,
      "band90": [
-      0.069,
-      4.119
+      0.036,
+      1.956
      ],
-     "sporadic_per_h": 0.02,
+     "sporadic_per_h": 0.019,
      "by_shower_per_h": {
-      "GEM": 0.513
+      "GEM": 0.247
      },
      "extrapolated": true
     }
    },
-   "sigma_ln": 1.047,
+   "sigma_ln": 1.011,
    "hourly_ref": [
-    [
-     "2026-12-14T00:00:00Z",
-     2.2964,
-     1.0216
-    ],
-    [
-     "2026-12-14T01:00:00Z",
-     2.3749,
-     1.0239
-    ],
-    [
-     "2026-12-14T02:00:00Z",
-     2.4562,
-     1.0261
-    ],
-    [
-     "2026-12-14T03:00:00Z",
-     2.5394,
-     1.0283
-    ],
-    [
-     "2026-12-14T04:00:00Z",
-     2.6249,
-     1.0304
-    ],
-    [
-     "2026-12-14T05:00:00Z",
-     2.7166,
-     1.0324
-    ],
-    [
-     "2026-12-14T06:00:00Z",
-     2.8084,
-     1.0344
-    ],
-    [
-     "2026-12-14T07:00:00Z",
-     2.9059,
-     1.0362
-    ],
-    [
-     "2026-12-14T08:00:00Z",
-     3.0048,
-     1.0381
-    ],
-    [
-     "2026-12-14T09:00:00Z",
-     3.1082,
-     1.0399
-    ],
-    [
-     "2026-12-14T10:00:00Z",
-     3.2146,
-     1.0416
-    ],
-    [
-     "2026-12-14T11:00:00Z",
-     3.3252,
-     1.0432
-    ],
-    [
-     "2026-12-14T12:00:00Z",
-     3.4395,
-     1.0448
-    ],
-    [
-     "2026-12-14T13:00:00Z",
-     3.5574,
-     1.0463
-    ],
-    [
-     "2026-12-14T14:00:00Z",
-     3.6122,
-     1.0471
-    ],
-    [
-     "2026-12-14T15:00:00Z",
-     3.3675,
-     1.0444
-    ],
-    [
-     "2026-12-14T16:00:00Z",
-     3.139,
-     1.0415
-    ],
-    [
-     "2026-12-14T17:00:00Z",
-     2.9266,
-     1.0384
-    ],
-    [
-     "2026-12-14T18:00:00Z",
-     2.7271,
-     1.0352
-    ],
-    [
-     "2026-12-14T19:00:00Z",
-     2.5436,
-     1.0318
-    ],
-    [
-     "2026-12-14T20:00:00Z",
-     2.3737,
-     1.0281
-    ],
-    [
-     "2026-12-14T21:00:00Z",
-     2.2143,
-     1.0242
-    ],
-    [
-     "2026-12-14T22:00:00Z",
-     2.066,
-     1.0202
-    ],
-    [
-     "2026-12-14T23:00:00Z",
-     1.9287,
-     1.0159
-    ],
     [
      "2026-12-15T00:00:00Z",
      1.8023,
@@ -520,14 +400,14 @@
      "lat": 40.71,
      "lon": -74.01,
      "tz": "America/New_York",
-     "hours": 9.5,
-     "expected_flashes_30_40cm": 5.44,
+     "hours": 8.25,
+     "expected_flashes_30_40cm": 3.14,
      "nights": [
       {
-       "start_utc": "2026-12-14T22:45:00Z",
+       "start_utc": "2026-12-15T00:00:00Z",
        "end_utc": "2026-12-15T00:45:00Z",
-       "local": "Mon 12/14 17:45-19:45 EST",
-       "hours": 2.0
+       "local": "Mon 12/14 19:00-19:45 EST",
+       "hours": 0.75
       },
       {
        "start_utc": "2026-12-15T22:45:00Z",
@@ -548,20 +428,14 @@
      "lat": 41.88,
      "lon": -87.63,
      "tz": "America/Chicago",
-     "hours": 10.0,
-     "expected_flashes_30_40cm": 5.79,
+     "hours": 9.25,
+     "expected_flashes_30_40cm": 4.34,
      "nights": [
       {
-       "start_utc": "2026-12-14T00:00:00Z",
-       "end_utc": "2026-12-14T00:15:00Z",
-       "local": "Sun 12/13 18:00-18:15 CST",
-       "hours": 0.25
-      },
-      {
-       "start_utc": "2026-12-14T23:30:00Z",
+       "start_utc": "2026-12-15T00:00:00Z",
        "end_utc": "2026-12-15T01:30:00Z",
-       "local": "Mon 12/14 17:30-19:30 CST",
-       "hours": 2.0
+       "local": "Mon 12/14 18:00-19:30 CST",
+       "hours": 1.5
       },
       {
        "start_utc": "2026-12-15T23:30:00Z",
@@ -582,15 +456,9 @@
      "lat": 34.05,
      "lon": -118.24,
      "tz": "America/Los_Angeles",
-     "hours": 11.75,
-     "expected_flashes_30_40cm": 8.91,
+     "hours": 10.25,
+     "expected_flashes_30_40cm": 5.3,
      "nights": [
-      {
-       "start_utc": "2026-12-14T01:45:00Z",
-       "end_utc": "2026-12-14T03:15:00Z",
-       "local": "Sun 12/13 17:45-19:15 PST",
-       "hours": 1.5
-      },
       {
        "start_utc": "2026-12-15T01:45:00Z",
        "end_utc": "2026-12-15T04:15:00Z",
@@ -616,15 +484,9 @@
      "lat": 51.51,
      "lon": -0.13,
      "tz": "Europe/London",
-     "hours": 7.5,
-     "expected_flashes_30_40cm": 4.8,
+     "hours": 6.5,
+     "expected_flashes_30_40cm": 2.09,
      "nights": [
-      {
-       "start_utc": "2026-12-14T17:15:00Z",
-       "end_utc": "2026-12-14T18:15:00Z",
-       "local": "Mon 12/14 17:15-18:15 GMT",
-       "hours": 1.0
-      },
       {
        "start_utc": "2026-12-15T17:15:00Z",
        "end_utc": "2026-12-15T20:00:00Z",
@@ -644,15 +506,9 @@
      "lat": 40.42,
      "lon": -3.7,
      "tz": "Europe/Madrid",
-     "hours": 9.0,
-     "expected_flashes_30_40cm": 6.6,
+     "hours": 7.25,
+     "expected_flashes_30_40cm": 2.21,
      "nights": [
-      {
-       "start_utc": "2026-12-14T18:00:00Z",
-       "end_utc": "2026-12-14T19:45:00Z",
-       "local": "Mon 12/14 19:00-20:45 CET",
-       "hours": 1.75
-      },
       {
        "start_utc": "2026-12-15T18:00:00Z",
        "end_utc": "2026-12-15T21:00:00Z",
@@ -672,15 +528,9 @@
      "lat": 37.98,
      "lon": 23.73,
      "tz": "Europe/Athens",
-     "hours": 8.75,
-     "expected_flashes_30_40cm": 7.33,
+     "hours": 7.0,
+     "expected_flashes_30_40cm": 2.37,
      "nights": [
-      {
-       "start_utc": "2026-12-14T16:15:00Z",
-       "end_utc": "2026-12-14T18:00:00Z",
-       "local": "Mon 12/14 18:15-20:00 EET",
-       "hours": 1.75
-      },
       {
        "start_utc": "2026-12-15T16:15:00Z",
        "end_utc": "2026-12-15T19:15:00Z",
@@ -700,15 +550,9 @@
      "lat": 35.68,
      "lon": 139.69,
      "tz": "Asia/Tokyo",
-     "hours": 8.25,
-     "expected_flashes_30_40cm": 8.7,
+     "hours": 6.5,
+     "expected_flashes_30_40cm": 3.39,
      "nights": [
-      {
-       "start_utc": "2026-12-14T08:30:00Z",
-       "end_utc": "2026-12-14T10:15:00Z",
-       "local": "Mon 12/14 17:30-19:15 JST",
-       "hours": 1.75
-      },
       {
        "start_utc": "2026-12-15T08:30:00Z",
        "end_utc": "2026-12-15T11:15:00Z",
@@ -728,15 +572,9 @@
      "lat": -33.87,
      "lon": 151.21,
      "tz": "Australia/Sydney",
-     "hours": 3.75,
-     "expected_flashes_30_40cm": 3.84,
+     "hours": 3.0,
+     "expected_flashes_30_40cm": 1.47,
      "nights": [
-      {
-       "start_utc": "2026-12-14T10:15:00Z",
-       "end_utc": "2026-12-14T11:00:00Z",
-       "local": "Mon 12/14 21:15-22:00 AEDT",
-       "hours": 0.75
-      },
       {
        "start_utc": "2026-12-15T10:15:00Z",
        "end_utc": "2026-12-15T11:30:00Z",
@@ -756,14 +594,14 @@
      "lat": -23.55,
      "lon": -46.63,
      "tz": "America/Sao_Paulo",
-     "hours": 6.5,
-     "expected_flashes_30_40cm": 4.41,
+     "hours": 5.25,
+     "expected_flashes_30_40cm": 2.12,
      "nights": [
       {
-       "start_utc": "2026-12-14T22:45:00Z",
+       "start_utc": "2026-12-15T00:00:00Z",
        "end_utc": "2026-12-15T00:30:00Z",
-       "local": "Mon 12/14 19:45-21:30 -03",
-       "hours": 1.75
+       "local": "Mon 12/14 21:00-21:30 -03",
+       "hours": 0.5
       },
       {
        "start_utc": "2026-12-15T22:45:00Z",
@@ -784,15 +622,9 @@
      "lat": -33.92,
      "lon": 18.42,
      "tz": "Africa/Johannesburg",
-     "hours": 4.5,
-     "expected_flashes_30_40cm": 3.47,
+     "hours": 3.5,
+     "expected_flashes_30_40cm": 1.07,
      "nights": [
-      {
-       "start_utc": "2026-12-14T19:00:00Z",
-       "end_utc": "2026-12-14T20:00:00Z",
-       "local": "Mon 12/14 21:00-22:00 SAST",
-       "hours": 1.0
-      },
       {
        "start_utc": "2026-12-15T19:00:00Z",
        "end_utc": "2026-12-15T20:30:00Z",
@@ -808,7 +640,7 @@
      ]
     }
    ],
-   "change_from_v1_1": "The Geminids 12/13-14/2026 best-hour rate for a 30-40 cm scope changed from 4.77/h (v1.1) to 3.49/h (v1.2) because efficiency is now fitted per program and LUMIO is counted over its 10 h overlap, not its 60 pooled hours."
+   "change_from_v1_1": "The Geminids 12/13-14/2026 best-hour rate for a 30-40 cm scope changed from 4.77/h (v1.1) to 1.74/h (v1.2) because efficiency is now fitted per program and LUMIO is counted over its 10 h overlap, not its 60 pooled hours."
   },
   {
    "id": "QUA-20261230",

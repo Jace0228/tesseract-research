@@ -1,39 +1,39 @@
 ---
 title: Moon Watch
 description: When to watch the Moon for meteoroid impact flashes and how many to expect, per city and telescope size.
-last_generated: "2026-12-22T14:17:31Z"
+last_generated: "2026-12-23T14:17:34Z"
 ---
 
 # Moon Watch — when to watch the Moon for meteoroid impact flashes, and how many to expect
 
-_Generated 2026-12-22 14:17 UTC. Gate: geometry PASS, v1.1 back-test INCOMPLETE, **v1.2 out-of-sample gate: INCOMPLETE (awaiting the November windows)** — **forecast not fully validated**: v1.2 (10/12/2026): the model now fits one detection efficiency per observing program (NASA, MIDAS, UEC, NELIOTA, TILT, LUMIO) and uses LUMIO's 10 overlapping hours, not its 60 pooled hours. The v1.2 gate is out-of-sample: three windows (Taurids 11/1-6 and 11/12-17/2026, Geminids 12/13-14/2026) were frozen in public/scoreboard.json before they happen, and are scored only on third-party reports; the v1.2 badge stays INCOMPLETE until at least one is scored. The log-normal sigma is one value for all terms, estimated out of sample from the leave-one-program-out residuals (the shower/sporadic split is not identifiable with 30 sessions) and floored at 0.5, so the bands are wide. v1.1 summary: v1.1 re-ran the gate with fetched data. Bar A: all 12 statements pass, including 7 measured from the TUM Geminids-2025 and Lyrids-2026 map images (lit fraction and night-side impact-capable fraction within 0.10, lit side exact); the maps' orientation is not stated, so sub-radiant angles were NOT scored. Bar B: 26 of 26 scorable hold-out sessions are inside their 90 % interval and pooled observed/expected is 220/208.8 = 1.05, but the log-normal sigma of the fit is 1.36 (bands about x9 wide each way; 11 of the passes are zero-count nights), the Geminid sessions are over-forecast (LUMIO 17 vs 99) and the sporadic background is under-forecast x4.7 against NELIOTA (145 vs 31): the pooled ratio is a cancellation. Banner kept pending review._
+_Generated 2026-12-23 14:17 UTC. Gate: geometry PASS, v1.1 back-test INCOMPLETE, **v1.2 out-of-sample gate: INCOMPLETE (awaiting the November windows)** — **forecast not fully validated**: v1.2 (10/12/2026): the model now fits one detection efficiency per observing program (NASA, MIDAS, UEC, NELIOTA, TILT, LUMIO) and uses LUMIO's 10 overlapping hours, not its 60 pooled hours. The v1.2 gate is out-of-sample: three windows (Taurids 11/1-6 and 11/12-17/2026, Geminids 12/13-14/2026) were frozen in public/scoreboard.json before they happen, and are scored only on third-party reports; the v1.2 badge stays INCOMPLETE until at least one is scored. The log-normal sigma is one value for all terms, estimated out of sample from the leave-one-program-out residuals (the shower/sporadic split is not identifiable with 30 sessions) and floored at 0.5, so the bands are wide. v1.1 summary: v1.1 re-ran the gate with fetched data. Bar A: all 12 statements pass, including 7 measured from the TUM Geminids-2025 and Lyrids-2026 map images (lit fraction and night-side impact-capable fraction within 0.10, lit side exact); the maps' orientation is not stated, so sub-radiant angles were NOT scored. Bar B: 26 of 26 scorable hold-out sessions are inside their 90 % interval and pooled observed/expected is 220/208.8 = 1.05, but the log-normal sigma of the fit is 1.36 (bands about x9 wide each way; 11 of the passes are zero-count nights), the Geminid sessions are over-forecast (LUMIO 17 vs 99) and the sporadic background is under-forecast x4.7 against NELIOTA (145 vs 31): the pooled ratio is a cancellation. Banner kept pending review._
 
 ## Next prime window: Geminids window
 
-- **When (UTC):** 2026-12-14 00:00 to 2026-12-17 06:00; best hour 2026-12-14 14:00 UTC
-- **Moon:** waxing, 20-50 % lit; watch the dark **west (leading)** limb in earthshine
-- **Geminids:** 85 % of its lunar impacts land on the side you can watch; sub-radiant point 11.9°, -39.9° (selenographic lat, lon east); calibrated
-- **Expected flashes per hour at the best hour:** 30-40 cm: 3.49/h (90 %: 0.62-19.58) · 20 cm: 1.51/h (90 %: 0.20-11.65) · 10 cm (extrapolated): 0.53/h (90 %: 0.07-4.12)
-- **Changed from v1.1:** The Geminids 12/13-14/2026 best-hour rate for a 30-40 cm scope changed from 4.77/h (v1.1) to 3.49/h (v1.2) because efficiency is now fitted per program and LUMIO is counted over its 10 h overlap, not its 60 pooled hours.
+- **When (UTC):** 2026-12-15 00:00 to 2026-12-17 06:00; best hour 2026-12-15 00:00 UTC
+- **Moon:** waxing, 29-50 % lit; watch the dark **west (leading)** limb in earthshine
+- **Geminids:** 82 % of its lunar impacts land on the side you can watch; sub-radiant point 11.8°, -45.3° (selenographic lat, lon east); calibrated
+- **Expected flashes per hour at the best hour:** 30-40 cm: 1.74/h (90 %: 0.33-9.21) · 20 cm: 0.75/h (90 %: 0.10-5.53) · 10 cm (extrapolated): 0.27/h (90 %: 0.04-1.96)
+- **Changed from v1.1:** The Geminids 12/13-14/2026 best-hour rate for a 30-40 cm scope changed from 4.77/h (v1.1) to 1.74/h (v1.2) because efficiency is now fitted per program and LUMIO is counted over its 10 h overlap, not its 60 pooled hours.
 
 | City (IANA zone) | Usable hours (Moon ≥ 20°, Sun ≤ −12°) | Local times | Expected flashes, 30-40 cm |
 |---|---|---|---|
-| New York (America/New_York) | 9.5 | Mon 12/14 17:45-19:45 EST; Tue 12/15 17:45-21:00 EST; Wed 12/16 17:45-22:00 EST | 5.4 |
-| Chicago (America/Chicago) | 10.0 | Sun 12/13 18:00-18:15 CST; Mon 12/14 17:30-19:30 CST; Tue 12/15 17:30-20:45 CST; Wed 12/16 17:30-22:00 CST | 5.8 |
-| Los Angeles (America/Los_Angeles) | 11.8 | Sun 12/13 17:45-19:15 PST; Mon 12/14 17:45-20:15 PST; Tue 12/15 17:45-21:15 PST; Wed 12/16 17:45-22:00 PST | 8.9 |
-| London (Europe/London) | 7.5 | Mon 12/14 17:15-18:15 GMT; Tue 12/15 17:15-20:00 GMT; Wed 12/16 17:30-21:15 GMT | 4.8 |
-| Madrid (Europe/Madrid) | 9.0 | Mon 12/14 19:00-20:45 CET; Tue 12/15 19:00-22:00 CET; Wed 12/16 19:00-23:15 CET | 6.6 |
-| Athens (Europe/Athens) | 8.8 | Mon 12/14 18:15-20:00 EET; Tue 12/15 18:15-21:15 EET; Wed 12/16 18:15-22:15 EET | 7.3 |
-| Tokyo (Asia/Tokyo) | 8.2 | Mon 12/14 17:30-19:15 JST; Tue 12/15 17:30-20:15 JST; Wed 12/16 17:30-21:15 JST | 8.7 |
-| Sydney (Australia/Sydney) | 3.8 | Mon 12/14 21:15-22:00 AEDT; Tue 12/15 21:15-22:30 AEDT; Wed 12/16 21:15-23:00 AEDT | 3.8 |
-| Sao Paulo (America/Sao_Paulo) | 6.5 | Mon 12/14 19:45-21:30 -03; Tue 12/15 19:45-22:00 -03; Wed 12/16 20:00-22:30 -03 | 4.4 |
-| Cape Town (Africa/Johannesburg) | 4.5 | Mon 12/14 21:00-22:00 SAST; Tue 12/15 21:00-22:30 SAST; Wed 12/16 21:00-23:00 SAST | 3.5 |
+| New York (America/New_York) | 8.2 | Mon 12/14 19:00-19:45 EST; Tue 12/15 17:45-21:00 EST; Wed 12/16 17:45-22:00 EST | 3.1 |
+| Chicago (America/Chicago) | 9.2 | Mon 12/14 18:00-19:30 CST; Tue 12/15 17:30-20:45 CST; Wed 12/16 17:30-22:00 CST | 4.3 |
+| Los Angeles (America/Los_Angeles) | 10.2 | Mon 12/14 17:45-20:15 PST; Tue 12/15 17:45-21:15 PST; Wed 12/16 17:45-22:00 PST | 5.3 |
+| London (Europe/London) | 6.5 | Tue 12/15 17:15-20:00 GMT; Wed 12/16 17:30-21:15 GMT | 2.1 |
+| Madrid (Europe/Madrid) | 7.2 | Tue 12/15 19:00-22:00 CET; Wed 12/16 19:00-23:15 CET | 2.2 |
+| Athens (Europe/Athens) | 7.0 | Tue 12/15 18:15-21:15 EET; Wed 12/16 18:15-22:15 EET | 2.4 |
+| Tokyo (Asia/Tokyo) | 6.5 | Tue 12/15 17:30-20:15 JST; Wed 12/16 17:30-21:15 JST | 3.4 |
+| Sydney (Australia/Sydney) | 3.0 | Tue 12/15 21:15-22:30 AEDT; Wed 12/16 21:15-23:00 AEDT | 1.5 |
+| Sao Paulo (America/Sao_Paulo) | 5.2 | Mon 12/14 21:00-21:30 -03; Tue 12/15 19:45-22:00 -03; Wed 12/16 20:00-22:30 -03 | 2.1 |
+| Cape Town (Africa/Johannesburg) | 3.5 | Tue 12/15 21:00-22:30 SAST; Wed 12/16 21:00-23:00 SAST | 1.1 |
 
 ## All windows, next 13 months
 
 | Window | UTC | Lit | Dark limb | 30-40 cm /h | 20 cm /h | 10 cm /h |
 |---|---|---|---|---|---|---|
-| Geminids window **(prime)** | 2026-12-14 00 → 2026-12-17 06 | 20-50 % | west (leading) | 3.49/h (90 %: 0.62-19.58) | 1.51/h (90 %: 0.20-11.65) | 0.53/h (90 %: 0.07-4.12) |
+| Geminids window **(prime)** | 2026-12-15 00 → 2026-12-17 06 | 29-50 % | west (leading) | 1.74/h (90 %: 0.33-9.21) | 0.75/h (90 %: 0.10-5.53) | 0.27/h (90 %: 0.04-1.96) |
 | Quadrantids window **(prime)** | 2026-12-30 20 → 2027-01-04 12 | 10-50 % | east (trailing) | 0.93/h (90 %: 0.35-2.44) | 0.40/h (90 %: 0.09-1.74) | 0.14/h (90 %: 0.03-0.61) |
 | Sporadic window | 2027-01-11 06 → 2027-01-15 21 | 10-50 % | west (leading) | 0.16/h (90 %: 0.03-0.94) | 0.07/h (90 %: 0.01-0.56) | 0.02/h (90 %: 0.00-0.20) |
 | Sporadic window | 2027-01-29 12 → 2027-02-03 07 | 10-50 % | east (trailing) | 0.16/h (90 %: 0.03-0.94) | 0.07/h (90 %: 0.01-0.56) | 0.02/h (90 %: 0.00-0.20) |
